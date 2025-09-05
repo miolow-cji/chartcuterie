@@ -1,0 +1,15 @@
+Package: chartcuterie
+Title: CJI Palettes and ggplot Scales
+Version: 0.0.0.9000
+Description: CJI-ready color palettes, ggplot2 scales, and a plotting theme
+    for reports and dashboards.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Authors@R: 
+    person("Michelle", "IoLow", , "michelle.iolow@cjinstitute.org", role = c("aut", "cre"))
+Imports: 
+    ggplot2
+Suggests:
+    scales
