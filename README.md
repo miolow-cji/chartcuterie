@@ -4,13 +4,17 @@ It provides palettes, color scales, and a theme using our official colors.
 
 ## Installation
 ```r
+
+## RUN THIS CHUNK TO INSTALL ##
 # install.packages("devtools")
 devtools::install_github(miolow-cji/chartcuterie')
 
 # Quick start
 library(chartcuterie)
 library(ggplot2)
+###############################
 
+## THIS IS THE TESTING EXAMPLES ##
 # example data and plots
 df <- data.frame(x = c("A", "B", "C"), y = c(3, 7, 5))
 
@@ -24,6 +28,7 @@ theme_chart()
 ggplot(mtcars, aes(mpg, wt, color = hp)) +
 geom_point(size = 3) + 
 scale_color_chart_gradient("dark_blue", n = 7) + theme_chart()
+###################################
 
 ## COLORS and PALETTES
 chart_pal_primary
