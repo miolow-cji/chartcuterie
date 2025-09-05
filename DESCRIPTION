@@ -13,3 +13,5 @@ Imports:
     ggplot2
 Suggests:
     scales
+URL: https://github.com/miolow-cji/chartcuterie
+BugReports: https://github.com/miolow-cji/chartcuterie/issues
